@@ -1,0 +1,3 @@
+  - Email: demo@habittracker.com
+  - Username: demouser
+  - Password: Demo123!
